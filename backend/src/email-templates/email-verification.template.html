@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HyperHire Email Verification</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      max-width: 600px;
+      margin: 0 auto;
+      padding: 20px;
+      background-color: #f8f9fa;
+    }
+
+    .header {
+      background-color: #ffffff;
+      padding: 25px 30px;
+      text-align: center;
+      border-bottom: 2px solid #f3f4f6;
+    }
+
+    .logo {
+      width: 153px;
+      height: 35px;
+      display: inline-block;
+    }
+
+    .content {
+      padding: 30px;
+      background-color: white;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 12px 24px;
+      background: linear-gradient(to right, #7c3aed, #4f46e5);
+      border-radius: 5px;
+      font-weight: bold;
+      text-align: center;
+      margin: 20px 0;
+    }
+
+    .button:hover {
+      background: linear-gradient(to right, #6d28d9, #4338ca);
+    }
+
+    .button a {
+      color: #ffffff;
+      text-decoration: none;
+    }
+
+    .footer {
+      margin-top: 20px;
+      font-size: 0.8em;
+      text-align: center;
+      color: #666;
+    }
+
+    .ai-powered {
+      font-style: italic;
+      color: #6b7280;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="header">
+    <img src="https://superhyre.io/images/sh-dash-logo.png" alt="Superhyre" class="logo" />
+  </div>
+  <div class="content">
+    <h1>Verify Your Email</h1>
+    <p>Hello, {{name}}</p>
+    <p>
+      Thank you for registering at <strong>HyperHire</strong>. To complete
+      your registration, please verify your email address by clicking the
+      button below:
+    </p>
+    <a href="{{link}}" class="button">Verify Email</a>
+    <p>
+      If you did not create this account, you can safely ignore this email.
+    </p>
+    <p>Thanks, <br />The HyperHire Team</p>
+  </div>
+  <div class="footer">
+    <p>
+      This is an automated message from HyperHire. Please do not reply to this
+      email.
+    </p>
+    <p>&copy; 2024 HyperHire. All rights reserved.</p>
+  </div>
+</body>
+
+</html>
